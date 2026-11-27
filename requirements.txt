@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain-core
+mcp
+langchain-mcp-adapters
+python-dotenv
+pytest
+httpx
+langchain-ollama
